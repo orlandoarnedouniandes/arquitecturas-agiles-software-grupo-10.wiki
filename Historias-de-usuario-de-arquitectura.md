@@ -1,17 +1,14 @@
 | Código                           | Nombre      | 
 |----------------------------------|-------------|
-|[HU01](HU01-‐-Carga-rápida-de-información-del-cliente)|Carga-rápida-de-información-del-cliente|
-|[HU02](HU02-‐-Soporte-para-picos-de-llamadas)|Soporte-para-picos-de-llamadas|
-|[HU03](HU03-‐-Alta-disponibilidad-del-sistema)|Alta-disponibilidad-del-sistema|
-|[HU04](HU04-‐-Seguridad-en-el-almacenamiento-de-datos)|Seguridad-en-el-almacenamiento-de-datos|
-|[HU05](HU05-‐-Mantenibilidad-del-sistema)|Mantenibilidad-del-sistema|
-|[HU06](HU06-‐-Fiabilidad-en-la-generación-de-reportes)|Fiabilidad-en-la-generación-de-reportes|
-|[HU07](HU07-‐-Usabilidad-de-la-aplicación-móvil)|Usabilidad-de-la-aplicación-móvil|
-|[HU08](HU08-‐-Portabilidad-del-sistema)|Portabilidad-del-sistema|
-|[HU09](HU09-‐-Eficiencia-en-la-facturación)|Eficiencia-en-la-facturación|
-|[HU10](HU10-‐-Flexibilidad-en-la-configuración-de-textos-de-llamada)|Flexibilidad-en-la-configuración-de-textos-de-llamada|
-|[HU11](HU11--‐-Monitoreo-continuo-de-los-canales-de-comunicación)|Monitoreo-continuo-de-los-canales-de-comunicación|
-|[HU12](HU12--‐-Escalabilidad-para-nuevos-servicios)|Escalabilidad-para-nuevos-servicios|
-
-
-
+|[HU01](HU01-‐-Carga-rápida-de-información-del-cliente)|Carga rápida de información del cliente|
+|[HU02](HU02-‐-Soporte-para-picos-de-llamadas)|Soporte para picos de llamadas|
+|[HU03](HU03-‐-Alta-disponibilidad-del-sistema)|Alta disponibilidad del sistema|
+|[HU04](HU04-‐-Seguridad-en-el-almacenamiento-de-datos)|Seguridad en el almacenamiento de datos|
+|[HU05](HU05-‐-Mantenibilidad-del-sistema)|Mantenibilidad del sistema|
+|[HU06](HU06-‐-Fiabilidad-en-la-generación-de-reportes)|Fiabilidad en la generación de reportes|
+|[HU07](HU07-‐-Usabilidad-de-la-aplicación-móvil)|Usabilidad de la aplicación móvil|
+|[HU08](HU08-‐-Portabilidad-del-sistema)|Portabilidad del sistema|
+|[HU09](HU09-‐-Eficiencia-en-la-facturación)|Eficiencia en la facturación|
+|[HU10](HU10-‐-Flexibilidad-en-la-configuración-de-textos-de-llamada)|Flexibilidad en la configuración de textos de llamada|
+|[HU11](HU11--‐-Monitoreo-continuo-de-los-canales-de-comunicación)|Monitoreo continuo de los canales de comunicación|
+|[HU12](HU12--‐-Escalabilidad-para-nuevos-servicios)|Escalabilidad para nuevos servicios|
