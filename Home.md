@@ -3,10 +3,10 @@
 ## Conformación de Equipo
 Apellidos | Nombres  | Emails Uniandes | Usuario GitHub 
 -- | -- | -- | -- 
-Arnedo Castellon | Orlando Enrique | o.arnedoc@uniandes.edu.co  | TBD|
+Arnedo Castellon | Orlando Enrique | o.arnedoc@uniandes.edu.co  | orlandoarnedouniandes|
 Estupiñan Olascuaga | Javier Orlando | j.estupinano@uniandes.edu.co  | TBD|
 Racini Meza | Angel Ricardo | a.racini@uniandes.edu.co  | TBD|
-Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | TBD|
+Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 
 ## Historias de usuario
 * [Historias-de-usuario-de-arquitectura](Historias-de-usuario-de-arquitectura)
