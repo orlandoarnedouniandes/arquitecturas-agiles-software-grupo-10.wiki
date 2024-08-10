@@ -1,5 +1,5 @@
 
-| Identificador | HU13 |
+| Identificador | HU12 |
 |-------------------------|-----------------------------|
 | Nombre | Escalabilidad para nuevos servicios |
 | Descripción | Como cliente empresarial, quiero que el sistema pueda soportar la adición de nuevos servicios, como analítica predictiva o inteligencia artificial, sin comprometer el rendimiento general. |
