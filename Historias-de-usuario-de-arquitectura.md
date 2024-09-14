@@ -20,7 +20,7 @@
 | Código                           | Nombre      | 
 |----------------------------------|-------------|
 | | |
-|[HU16](HU16-‐-HU16---Confidencialidad-para-en-el-uso-de-información-por-parte-el-agente)|Confidencialidad para en el uso de información por parte el agente|
+|[HU16](HU16---Confidencialidad-para-en-el-uso-de-información-por-parte-el-agente)|Confidencialidad para en el uso de información por parte el agente|
 |[HU17](HU17---Estabilidad-del-sistema-bajo-ataque)|Estabilidad del sistema bajo ataque|
 |[HU18](HU18---Control-de-funcionalidades-para-diferentes-perfiles)|Control de funcionalidades para diferentes perfiles|
 |[HU19](HU19-‐-Confirmación-de-la-identidad-del-cliente)|Confirmación de la identidad del cliente|
