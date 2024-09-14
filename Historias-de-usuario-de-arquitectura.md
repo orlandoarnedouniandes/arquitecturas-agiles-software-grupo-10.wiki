@@ -1,3 +1,5 @@
+## Disponibilidad
+
 | Código                           | Nombre      | 
 |----------------------------------|-------------|
 |[HU01](HU01-‐-Carga-rápida-de-información-del-cliente)|Carga rápida de información del cliente|
@@ -12,3 +14,13 @@
 |[HU10](HU10-‐-Flexibilidad-en-la-configuración-de-textos-de-llamada)|Flexibilidad en la configuración de textos de llamada|
 |[HU11](HU11--‐-Monitoreo-continuo-de-los-canales-de-comunicación)|Monitoreo continuo de los canales de comunicación|
 |[HU12](HU12--‐-Escalabilidad-para-nuevos-servicios)|Escalabilidad para nuevos servicios|
+
+## Seguridad
+
+| Código                           | Nombre      | 
+|----------------------------------|-------------|
+| | |
+| | |
+|[HU07](HU07-‐-confirmacion-identidad-cliente)|Confirmación de la identidad del cliente|
+|[HU08](HU07-‐-integridad-de-la-solicitud-cliente)|Integridad de la solicitud del cliente|
+|[HU09](HU07-‐-segregación-permisos-en-sistema)|Segregación de permisos y accesos en el sistema|
