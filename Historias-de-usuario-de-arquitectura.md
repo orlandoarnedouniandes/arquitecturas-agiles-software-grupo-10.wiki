@@ -20,9 +20,9 @@
 | Código                           | Nombre      | 
 |----------------------------------|-------------|
 | | |
-|[HU16](HU16-‐- confidencialidad-agente)|Confidencialidad para en el uso de información por parte el agente|
-|[HU17](HU17-‐- estabilidad-ataque)|Estabilidad del sistema bajo ataque|
-|[HU18](HU18-‐- validacion-pefiles)|Control de funcionalidades para diferentes perfiles|
+|[HU16](HU16-‐-confidencialidad-agente)|Confidencialidad para en el uso de información por parte el agente|
+|[HU17](HU17-‐-estabilidad-ataque)|Estabilidad del sistema bajo ataque|
+|[HU18](HU18-‐-validacion-pefiles)|Control de funcionalidades para diferentes perfiles|
 |[HU19](HU19-‐-Confirmación-de-la-identidad-del-cliente)|Confirmación de la identidad del cliente|
 |[HU20](HU20-‐-Integridad-de-la-solicitud-del-cliente)|Integridad de la solicitud del cliente|
 |[HU21](HU21-‐-segregación-de-permisos-y-accesos-en-el-sistema)|Segregación de permisos y accesos en el sistema|
