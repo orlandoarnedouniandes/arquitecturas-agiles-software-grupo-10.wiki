@@ -22,5 +22,5 @@
 | | |
 | | |
 |[HU19](HU19-‐-Confirmación-de-la-identidad-del-cliente)|Confirmación de la identidad del cliente|
-|[HU08](HU07-‐-integridad-de-la-solicitud-cliente)|Integridad de la solicitud del cliente|
+|[HU08](HU20-‐-Integridad-de-la-solicitud-del-cliente)|Integridad de la solicitud del cliente|
 |[HU09](HU07-‐-segregación-permisos-en-sistema)|Segregación de permisos y accesos en el sistema|
