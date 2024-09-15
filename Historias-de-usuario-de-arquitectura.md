@@ -29,3 +29,7 @@
 |[HU19](HU19-‐-Confirmación-de-la-identidad-del-cliente)|Confirmación de la identidad del cliente|
 |[HU20](HU20-‐-Integridad-de-la-solicitud-del-cliente)|Integridad de la solicitud del cliente|
 |[HU21](HU21-‐-segregación-de-permisos-y-accesos-en-el-sistema)|Segregación de permisos y accesos en el sistema|
+|[HU22](HU22-‐-cliente-divulgar-informacion)|Cliente divulgar información|
+|[HU23](HU23-‐-cliente-denegacion-servicio)|Cliente denegación servicio|
+|[HU24](HU24-‐-cliente-elevacion-privilegios)|Cliente elevación privilegios|
+
