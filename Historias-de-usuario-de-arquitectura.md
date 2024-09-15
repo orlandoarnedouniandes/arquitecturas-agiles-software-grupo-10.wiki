@@ -21,8 +21,8 @@
 |----------------------------------|-------------|
 | | |
 |[HU13](HU13-‐-agente-suplantacion)|Suplantación de un agente|
-|[HU14](HU13-‐-agente-alteracion)|Alteración información agente|
-|[HU15](HU13-‐-agente-repudio)|Repudio Agente|
+|[HU14](HU14-‐-agente-alteracion)|Alteración información agente|
+|[HU15](HU15-‐-agente-repudio)|Repudio Agente|
 |[HU16](HU16-‐-Confidencialidad-para-en-el-uso-de-información-por-parte-el-agente)|Confidencialidad para en el uso de información por parte el agente|
 |[HU17](HU17-‐-Estabilidad-del-sistema-bajo-ataque)|Estabilidad del sistema bajo ataque|
 |[HU18](HU18-‐-Control-de-funcionalidades-para-diferentes-perfiles)|Control de funcionalidades para diferentes perfiles|
